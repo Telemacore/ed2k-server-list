@@ -1,12 +1,6 @@
 {
-  "last_updated": "2026-12-14 12:07:22",
+  "last_updated": "2026-12-15 13:39:45",
   "global_history": [
-    {
-      "timestamp": "2026-10-10 04:01:36",
-      "active_servers": 35,
-      "total_users": 153328,
-      "total_files": 56582784
-    },
     {
       "timestamp": "2026-10-10 11:48:03",
       "active_servers": 33,
@@ -1080,6 +1074,12 @@
       "active_servers": 34,
       "total_users": 142711,
       "total_files": 258957291
+    },
+    {
+      "timestamp": "2026-12-15 13:39:45",
+      "active_servers": 33,
+      "total_users": 139075,
+      "total_files": 260617541
     }
   ],
   "servers": {
@@ -1088,7 +1088,7 @@
       "port": 43333,
       "key": "145.14.131.254:43333",
       "first_seen": "2026-08-04 11:31:46",
-      "last_seen": "2026-12-14 12:07:22",
+      "last_seen": "2026-12-15 13:39:45",
       "status": "online",
       "name": "Astra-4",
       "description": "Astra-4 Server",
@@ -1096,8 +1096,8 @@
       "country_code": "CR",
       "country_name": "Costa Rica",
       "flag": "<img src=\"https://flagcdn.io/cr.svg\" width=\"22\" height=\"15\" alt=\"CR\" class=\"flag-icon\" title=\"Costa Rica\">",
-      "users": 112,
-      "files": 104082,
+      "users": 128,
+      "files": 142830,
       "max_users": 300000,
       "soft_files": 1000000,
       "hard_files": 5000000,
@@ -1114,12 +1114,6 @@
         }
       ],
       "metrics": [
-        {
-          "timestamp": "2026-10-10 04:01:36",
-          "users": 122,
-          "files": 159551,
-          "status": "online"
-        },
         {
           "timestamp": "2026-10-10 11:48:03",
           "users": 165,
@@ -2193,6 +2187,12 @@
           "users": 112,
           "files": 104082,
           "status": "online"
+        },
+        {
+          "timestamp": "2026-12-15 13:39:45",
+          "users": 128,
+          "files": 142830,
+          "status": "online"
         }
       ]
     },
@@ -2201,7 +2201,7 @@
       "port": 6082,
       "key": "85.17.116.222:6082",
       "first_seen": "2026-08-04 11:31:46",
-      "last_seen": "2026-12-14 12:07:22",
+      "last_seen": "2026-12-15 13:39:45",
       "status": "online",
       "name": "ed2k-rust",
       "description": "ipv6 2001:1af8:5301:125:1c00:4bff:fe00:1902",
@@ -2209,8 +2209,8 @@
       "country_code": "NL",
       "country_name": "The Netherlands",
       "flag": "<img src=\"https://flagcdn.io/nl.svg\" width=\"22\" height=\"15\" alt=\"NL\" class=\"flag-icon\" title=\"The Netherlands\">",
-      "users": 15207,
-      "files": 4372165,
+      "users": 13673,
+      "files": 3809080,
       "max_users": 75000,
       "soft_files": 1000000,
       "hard_files": 1000000,
@@ -2231,12 +2231,6 @@
         }
       ],
       "metrics": [
-        {
-          "timestamp": "2026-10-10 04:01:36",
-          "users": 13363,
-          "files": 4949957,
-          "status": "online"
-        },
         {
           "timestamp": "2026-10-10 11:48:03",
           "users": 12430,
@@ -3310,6 +3304,12 @@
           "users": 15207,
           "files": 4372165,
           "status": "online"
+        },
+        {
+          "timestamp": "2026-12-15 13:39:45",
+          "users": 13673,
+          "files": 3809080,
+          "status": "online"
         }
       ]
     },
@@ -3318,16 +3318,16 @@
       "port": 56612,
       "key": "85.137.248.210:56612",
       "first_seen": "2026-08-04 11:31:46",
-      "last_seen": "2026-12-14 12:07:22",
+      "last_seen": "2026-12-15 13:39:45",
       "status": "online",
       "name": "MO-Tardis",
-      "description": "Tardis",
-      "version": "17.15 (eNode-go v0.5.37)",
+      "description": "!Pv6 2a0f:5f40::fa",
+      "version": "17.15 (eNode-go v0.5.40)",
       "country_code": "NL",
       "country_name": "The Netherlands",
       "flag": "<img src=\"https://flagcdn.io/nl.svg\" width=\"22\" height=\"15\" alt=\"NL\" class=\"flag-icon\" title=\"The Netherlands\">",
-      "users": 735,
-      "files": 3214801,
+      "users": 664,
+      "files": 1509919,
       "max_users": 50000,
       "soft_files": 250000,
       "hard_files": 250000,
@@ -3377,15 +3377,13 @@
         {
           "timestamp": "2026-10-25 20:18:45",
           "description": "Tardis"
+        },
+        {
+          "timestamp": "2026-12-15 13:39:45",
+          "description": "!Pv6 2a0f:5f40::fa"
         }
       ],
       "metrics": [
-        {
-          "timestamp": "2026-10-10 04:01:36",
-          "users": 693,
-          "files": 457355,
-          "status": "online"
-        },
         {
           "timestamp": "2026-10-10 11:48:03",
           "users": 1401,
@@ -4459,6 +4457,12 @@
           "users": 735,
           "files": 3214801,
           "status": "online"
+        },
+        {
+          "timestamp": "2026-12-15 13:39:45",
+          "users": 664,
+          "files": 1509919,
+          "status": "online"
         }
       ]
     },
@@ -4493,12 +4497,6 @@
         }
       ],
       "metrics": [
-        {
-          "timestamp": "2026-10-10 04:01:36",
-          "users": 5274,
-          "files": 1882250,
-          "status": "online"
-        },
         {
           "timestamp": "2026-10-10 11:48:03",
           "users": 7888,
@@ -5572,6 +5570,12 @@
           "users": 0,
           "files": 0,
           "status": "offline"
+        },
+        {
+          "timestamp": "2026-12-15 13:39:45",
+          "users": 0,
+          "files": 0,
+          "status": "offline"
         }
       ]
     },
@@ -5580,7 +5584,7 @@
       "port": 47111,
       "key": "37.143.128.252:47111",
       "first_seen": "2026-08-04 11:31:46",
-      "last_seen": "2026-12-14 12:07:22",
+      "last_seen": "2026-12-15 13:39:45",
       "status": "online",
       "name": "Holy Donkey 1",
       "description": "Holy Donkey 1 Server",
@@ -5588,8 +5592,8 @@
       "country_code": "CL",
       "country_name": "Chile",
       "flag": "<img src=\"https://flagcdn.io/cl.svg\" width=\"22\" height=\"15\" alt=\"CL\" class=\"flag-icon\" title=\"Chile\">",
-      "users": 88,
-      "files": 157587,
+      "users": 130,
+      "files": 150854,
       "max_users": 300000,
       "soft_files": 1000000,
       "hard_files": 5000000,
@@ -5606,12 +5610,6 @@
         }
       ],
       "metrics": [
-        {
-          "timestamp": "2026-10-10 04:01:36",
-          "users": 137,
-          "files": 116864,
-          "status": "online"
-        },
         {
           "timestamp": "2026-10-10 11:48:03",
           "users": 177,
@@ -6685,6 +6683,12 @@
           "users": 88,
           "files": 157587,
           "status": "online"
+        },
+        {
+          "timestamp": "2026-12-15 13:39:45",
+          "users": 130,
+          "files": 150854,
+          "status": "online"
         }
       ]
     },
@@ -6723,12 +6727,6 @@
         }
       ],
       "metrics": [
-        {
-          "timestamp": "2026-10-10 04:01:36",
-          "users": 5512,
-          "files": 2829749,
-          "status": "online"
-        },
         {
           "timestamp": "2026-10-10 11:48:03",
           "users": 0,
@@ -7802,6 +7800,12 @@
           "users": 0,
           "files": 0,
           "status": "offline"
+        },
+        {
+          "timestamp": "2026-12-15 13:39:45",
+          "users": 0,
+          "files": 0,
+          "status": "offline"
         }
       ]
     },
@@ -7810,7 +7814,7 @@
       "port": 9197,
       "key": "147.78.2.254:9197",
       "first_seen": "2026-08-04 11:31:46",
-      "last_seen": "2026-12-14 12:07:22",
+      "last_seen": "2026-12-15 13:39:45",
       "status": "online",
       "name": "eDonkey Server 3",
       "description": "eDonkey Server 3",
@@ -7818,8 +7822,8 @@
       "country_code": "IL",
       "country_name": "Israel",
       "flag": "<img src=\"https://flagcdn.io/il.svg\" width=\"22\" height=\"15\" alt=\"IL\" class=\"flag-icon\" title=\"Israel\">",
-      "users": 155,
-      "files": 131542,
+      "users": 178,
+      "files": 156590,
       "max_users": 300000,
       "soft_files": 1000000,
       "hard_files": 5000000,
@@ -7836,12 +7840,6 @@
         }
       ],
       "metrics": [
-        {
-          "timestamp": "2026-10-10 04:01:36",
-          "users": 227,
-          "files": 280765,
-          "status": "online"
-        },
         {
           "timestamp": "2026-10-10 11:48:03",
           "users": 310,
@@ -8915,6 +8913,12 @@
           "users": 155,
           "files": 131542,
           "status": "online"
+        },
+        {
+          "timestamp": "2026-12-15 13:39:45",
+          "users": 178,
+          "files": 156590,
+          "status": "online"
         }
       ]
     },
@@ -8923,7 +8927,7 @@
       "port": 42830,
       "key": "185.123.101.79:42830",
       "first_seen": "2026-08-04 11:31:46",
-      "last_seen": "2026-12-14 12:07:22",
+      "last_seen": "2026-12-15 13:39:45",
       "status": "online",
       "name": "Don Pedro",
       "description": "Don Pedro Server",
@@ -8931,8 +8935,8 @@
       "country_code": "TR",
       "country_name": "Türkiye",
       "flag": "<img src=\"https://flagcdn.io/tr.svg\" width=\"22\" height=\"15\" alt=\"TR\" class=\"flag-icon\" title=\"Türkiye\">",
-      "users": 153,
-      "files": 179316,
+      "users": 168,
+      "files": 226183,
       "max_users": 300000,
       "soft_files": 1000000,
       "hard_files": 5000000,
@@ -8949,12 +8953,6 @@
         }
       ],
       "metrics": [
-        {
-          "timestamp": "2026-10-10 04:01:36",
-          "users": 160,
-          "files": 136005,
-          "status": "online"
-        },
         {
           "timestamp": "2026-10-10 11:48:03",
           "users": 233,
@@ -10028,6 +10026,12 @@
           "users": 153,
           "files": 179316,
           "status": "online"
+        },
+        {
+          "timestamp": "2026-12-15 13:39:45",
+          "users": 168,
+          "files": 226183,
+          "status": "online"
         }
       ]
     },
@@ -10036,7 +10040,7 @@
       "port": 4725,
       "key": "176.123.5.89:4725",
       "first_seen": "2026-08-04 11:31:46",
-      "last_seen": "2026-12-14 12:07:22",
+      "last_seen": "2026-12-15 13:39:45",
       "status": "online",
       "name": "eMule Sunrise",
       "description": "Not perfect, but real",
@@ -10044,8 +10048,8 @@
       "country_code": "MD",
       "country_name": "Moldova",
       "flag": "<img src=\"https://flagcdn.io/md.svg\" width=\"22\" height=\"15\" alt=\"MD\" class=\"flag-icon\" title=\"Moldova\">",
-      "users": 50727,
-      "files": 22597718,
+      "users": 52119,
+      "files": 23515362,
       "max_users": 55000,
       "soft_files": 20000,
       "hard_files": 22000,
@@ -10062,12 +10066,6 @@
         }
       ],
       "metrics": [
-        {
-          "timestamp": "2026-10-10 04:01:36",
-          "users": 41935,
-          "files": 17068815,
-          "status": "online"
-        },
         {
           "timestamp": "2026-10-10 11:48:03",
           "users": 54973,
@@ -11141,6 +11139,12 @@
           "users": 50727,
           "files": 22597718,
           "status": "online"
+        },
+        {
+          "timestamp": "2026-12-15 13:39:45",
+          "users": 52119,
+          "files": 23515362,
+          "status": "online"
         }
       ]
     },
@@ -11149,16 +11153,16 @@
       "port": 4232,
       "key": "91.208.162.182:4232",
       "first_seen": "2026-08-04 11:31:46",
-      "last_seen": "2026-12-14 12:07:22",
+      "last_seen": "2026-12-15 13:39:45",
       "status": "online",
       "name": "MO-Server",
-      "description": "!NFO-Server v18.1",
+      "description": "!Pv6 2001:678:6d4:5100::1e9",
       "version": "18.1",
       "country_code": "MD",
       "country_name": "Moldova",
       "flag": "<img src=\"https://flagcdn.io/md.svg\" width=\"22\" height=\"15\" alt=\"MD\" class=\"flag-icon\" title=\"Moldova\">",
-      "users": 5335,
-      "files": 1789657,
+      "users": 3439,
+      "files": 973876,
       "max_users": 50000,
       "soft_files": 250000,
       "hard_files": 250000,
@@ -11192,15 +11196,13 @@
         {
           "timestamp": "2026-12-08 22:59:19",
           "description": "!NFO-Server v18.1"
+        },
+        {
+          "timestamp": "2026-12-15 13:39:45",
+          "description": "!Pv6 2001:678:6d4:5100::1e9"
         }
       ],
       "metrics": [
-        {
-          "timestamp": "2026-10-10 04:01:36",
-          "users": 4736,
-          "files": 2795274,
-          "status": "online"
-        },
         {
           "timestamp": "2026-10-10 11:48:03",
           "users": 7526,
@@ -12274,6 +12276,12 @@
           "users": 5335,
           "files": 1789657,
           "status": "online"
+        },
+        {
+          "timestamp": "2026-12-15 13:39:45",
+          "users": 3439,
+          "files": 973876,
+          "status": "online"
         }
       ]
     },
@@ -12282,7 +12290,7 @@
       "port": 9197,
       "key": "91.148.135.254:9197",
       "first_seen": "2026-08-04 11:31:46",
-      "last_seen": "2026-12-14 12:07:22",
+      "last_seen": "2026-12-15 13:39:45",
       "status": "online",
       "name": "eDonkey Server 1",
       "description": "eDonkey Server 1",
@@ -12290,8 +12298,8 @@
       "country_code": "CY",
       "country_name": "Cyprus",
       "flag": "<img src=\"https://flagcdn.io/cy.svg\" width=\"22\" height=\"15\" alt=\"CY\" class=\"flag-icon\" title=\"Cyprus\">",
-      "users": 257,
-      "files": 285096,
+      "users": 281,
+      "files": 327841,
       "max_users": 300000,
       "soft_files": 1000000,
       "hard_files": 5000000,
@@ -12308,12 +12316,6 @@
         }
       ],
       "metrics": [
-        {
-          "timestamp": "2026-10-10 04:01:36",
-          "users": 228,
-          "files": 296320,
-          "status": "online"
-        },
         {
           "timestamp": "2026-10-10 11:48:03",
           "users": 321,
@@ -13387,6 +13389,12 @@
           "users": 257,
           "files": 285096,
           "status": "online"
+        },
+        {
+          "timestamp": "2026-12-15 13:39:45",
+          "users": 281,
+          "files": 327841,
+          "status": "online"
         }
       ]
     },
@@ -13395,7 +13403,7 @@
       "port": 42011,
       "key": "223.165.4.251:42011",
       "first_seen": "2026-08-04 11:31:46",
-      "last_seen": "2026-12-14 12:07:22",
+      "last_seen": "2026-12-15 13:39:45",
       "status": "online",
       "name": "Pentium Pilat 2023",
       "description": "Pentium Pilat 2023",
@@ -13403,8 +13411,8 @@
       "country_code": "TW",
       "country_name": "Taiwan",
       "flag": "<img src=\"https://flagcdn.io/tw.svg\" width=\"22\" height=\"15\" alt=\"TW\" class=\"flag-icon\" title=\"Taiwan\">",
-      "users": 171,
-      "files": 129363,
+      "users": 172,
+      "files": 136150,
       "max_users": 300000,
       "soft_files": 1000000,
       "hard_files": 5000000,
@@ -13421,12 +13429,6 @@
         }
       ],
       "metrics": [
-        {
-          "timestamp": "2026-10-10 04:01:36",
-          "users": 179,
-          "files": 202287,
-          "status": "online"
-        },
         {
           "timestamp": "2026-10-10 11:48:03",
           "users": 241,
@@ -14500,6 +14502,12 @@
           "users": 171,
           "files": 129363,
           "status": "online"
+        },
+        {
+          "timestamp": "2026-12-15 13:39:45",
+          "users": 172,
+          "files": 136150,
+          "status": "online"
         }
       ]
     },
@@ -14538,12 +14546,6 @@
         }
       ],
       "metrics": [
-        {
-          "timestamp": "2026-10-10 04:01:36",
-          "users": 3207,
-          "files": 2035716,
-          "status": "online"
-        },
         {
           "timestamp": "2026-10-10 11:48:03",
           "users": 0,
@@ -15617,6 +15619,12 @@
           "users": 0,
           "files": 0,
           "status": "offline"
+        },
+        {
+          "timestamp": "2026-12-15 13:39:45",
+          "users": 0,
+          "files": 0,
+          "status": "offline"
         }
       ]
     },
@@ -15625,7 +15633,7 @@
       "port": 48617,
       "key": "103.75.116.41:48617",
       "first_seen": "2026-08-04 11:31:46",
-      "last_seen": "2026-12-14 12:07:22",
+      "last_seen": "2026-12-15 13:39:45",
       "status": "online",
       "name": "eMule Angel",
       "description": "eMule Angel",
@@ -15633,8 +15641,8 @@
       "country_code": "MY",
       "country_name": "Malaysia",
       "flag": "<img src=\"https://flagcdn.io/my.svg\" width=\"22\" height=\"15\" alt=\"MY\" class=\"flag-icon\" title=\"Malaysia\">",
-      "users": 138,
-      "files": 76567,
+      "users": 137,
+      "files": 52390,
       "max_users": 300000,
       "soft_files": 1000000,
       "hard_files": 5000000,
@@ -15651,12 +15659,6 @@
         }
       ],
       "metrics": [
-        {
-          "timestamp": "2026-10-10 04:01:36",
-          "users": 98,
-          "files": 43618,
-          "status": "online"
-        },
         {
           "timestamp": "2026-10-10 11:48:03",
           "users": 162,
@@ -16730,6 +16732,12 @@
           "users": 138,
           "files": 76567,
           "status": "online"
+        },
+        {
+          "timestamp": "2026-12-15 13:39:45",
+          "users": 137,
+          "files": 52390,
+          "status": "online"
         }
       ]
     },
@@ -16764,12 +16772,6 @@
         }
       ],
       "metrics": [
-        {
-          "timestamp": "2026-10-10 04:01:36",
-          "users": 162,
-          "files": 87705,
-          "status": "online"
-        },
         {
           "timestamp": "2026-10-10 11:48:03",
           "users": 212,
@@ -17843,6 +17845,12 @@
           "users": 0,
           "files": 0,
           "status": "offline"
+        },
+        {
+          "timestamp": "2026-12-15 13:39:45",
+          "users": 0,
+          "files": 0,
+          "status": "offline"
         }
       ]
     },
@@ -17851,7 +17859,7 @@
       "port": 42011,
       "key": "103.97.203.251:42011",
       "first_seen": "2026-08-04 11:31:46",
-      "last_seen": "2026-12-14 12:07:22",
+      "last_seen": "2026-12-15 13:39:45",
       "status": "online",
       "name": "Pentium Pilat 2022",
       "description": "Pentium Pilat 2022",
@@ -17859,8 +17867,8 @@
       "country_code": "IN",
       "country_name": "India",
       "flag": "<img src=\"https://flagcdn.io/in.svg\" width=\"22\" height=\"15\" alt=\"IN\" class=\"flag-icon\" title=\"India\">",
-      "users": 113,
-      "files": 80364,
+      "users": 145,
+      "files": 172652,
       "max_users": 300000,
       "soft_files": 1000000,
       "hard_files": 5000000,
@@ -17877,12 +17885,6 @@
         }
       ],
       "metrics": [
-        {
-          "timestamp": "2026-10-10 04:01:36",
-          "users": 194,
-          "files": 199488,
-          "status": "online"
-        },
         {
           "timestamp": "2026-10-10 11:48:03",
           "users": 258,
@@ -18956,6 +18958,12 @@
           "users": 113,
           "files": 80364,
           "status": "online"
+        },
+        {
+          "timestamp": "2026-12-15 13:39:45",
+          "users": 145,
+          "files": 172652,
+          "status": "online"
         }
       ]
     },
@@ -18990,12 +18998,6 @@
         }
       ],
       "metrics": [
-        {
-          "timestamp": "2026-10-10 04:01:36",
-          "users": 1137,
-          "files": 427634,
-          "status": "online"
-        },
         {
           "timestamp": "2026-10-10 11:48:03",
           "users": 1896,
@@ -20069,6 +20071,12 @@
           "users": 0,
           "files": 0,
           "status": "offline"
+        },
+        {
+          "timestamp": "2026-12-15 13:39:45",
+          "users": 0,
+          "files": 0,
+          "status": "offline"
         }
       ]
     },
@@ -20077,7 +20085,7 @@
       "port": 47111,
       "key": "91.148.135.252:47111",
       "first_seen": "2026-08-04 11:31:46",
-      "last_seen": "2026-12-14 12:07:22",
+      "last_seen": "2026-12-15 13:39:45",
       "status": "online",
       "name": "Holy Donkey 3",
       "description": "Holy Donkey 3 Server",
@@ -20085,8 +20093,8 @@
       "country_code": "CY",
       "country_name": "Cyprus",
       "flag": "<img src=\"https://flagcdn.io/cy.svg\" width=\"22\" height=\"15\" alt=\"CY\" class=\"flag-icon\" title=\"Cyprus\">",
-      "users": 160,
-      "files": 241080,
+      "users": 158,
+      "files": 239761,
       "max_users": 300000,
       "soft_files": 1000000,
       "hard_files": 5000000,
@@ -20103,12 +20111,6 @@
         }
       ],
       "metrics": [
-        {
-          "timestamp": "2026-10-10 04:01:36",
-          "users": 154,
-          "files": 142961,
-          "status": "online"
-        },
         {
           "timestamp": "2026-10-10 11:48:03",
           "users": 231,
@@ -21182,6 +21184,12 @@
           "users": 160,
           "files": 241080,
           "status": "online"
+        },
+        {
+          "timestamp": "2026-12-15 13:39:45",
+          "users": 158,
+          "files": 239761,
+          "status": "online"
         }
       ]
     },
@@ -21190,16 +21198,16 @@
       "port": 4232,
       "key": "212.95.35.240:4232",
       "first_seen": "2026-08-04 11:31:46",
-      "last_seen": "2026-12-14 12:07:22",
+      "last_seen": "2026-12-15 13:39:45",
       "status": "online",
       "name": "eMule Cosmic",
       "description": "IPv6 2a00:c98:400f:112:1c00:62ff:fe00:c77",
-      "version": "17.15 (eNode-go v0.5.37)",
+      "version": "17.15 (eNode-go v0.5.40)",
       "country_code": "DE",
       "country_name": "Germany",
       "flag": "<img src=\"https://flagcdn.io/de.svg\" width=\"22\" height=\"15\" alt=\"DE\" class=\"flag-icon\" title=\"Germany\">",
-      "users": 2281,
-      "files": 7876328,
+      "users": 2518,
+      "files": 9049550,
       "max_users": 50000,
       "soft_files": 250000,
       "hard_files": 250000,
@@ -21232,12 +21240,6 @@
         }
       ],
       "metrics": [
-        {
-          "timestamp": "2026-10-10 04:01:36",
-          "users": 2181,
-          "files": 1239619,
-          "status": "online"
-        },
         {
           "timestamp": "2026-10-10 11:48:03",
           "users": 3894,
@@ -22311,6 +22313,12 @@
           "users": 2281,
           "files": 7876328,
           "status": "online"
+        },
+        {
+          "timestamp": "2026-12-15 13:39:45",
+          "users": 2518,
+          "files": 9049550,
+          "status": "online"
         }
       ]
     },
@@ -22319,16 +22327,16 @@
       "port": 4232,
       "key": "143.246.192.192:4232",
       "first_seen": "2026-08-04 11:31:46",
-      "last_seen": "2026-12-14 12:07:22",
+      "last_seen": "2026-12-15 13:39:45",
       "status": "online",
       "name": "eMule-Nordic",
-      "description": "back to the roots",
-      "version": "17.15",
+      "description": "!Pv6 2a0f:5f40:1:1::39",
+      "version": "18.1",
       "country_code": "SE",
       "country_name": "Sweden",
       "flag": "<img src=\"https://flagcdn.io/se.svg\" width=\"22\" height=\"15\" alt=\"SE\" class=\"flag-icon\" title=\"Sweden\">",
-      "users": 1053,
-      "files": 650485,
+      "users": 933,
+      "files": 403032,
       "max_users": 50000,
       "soft_files": 250000,
       "hard_files": 250000,
@@ -22406,15 +22414,13 @@
         {
           "timestamp": "2026-11-29 23:39:01",
           "description": "back to the roots"
+        },
+        {
+          "timestamp": "2026-12-15 13:39:45",
+          "description": "!Pv6 2a0f:5f40:1:1::39"
         }
       ],
       "metrics": [
-        {
-          "timestamp": "2026-10-10 04:01:36",
-          "users": 294,
-          "files": 541068,
-          "status": "online"
-        },
         {
           "timestamp": "2026-10-10 11:48:03",
           "users": 715,
@@ -23488,6 +23494,12 @@
           "users": 1053,
           "files": 650485,
           "status": "online"
+        },
+        {
+          "timestamp": "2026-12-15 13:39:45",
+          "users": 933,
+          "files": 403032,
+          "status": "online"
         }
       ]
     },
@@ -23522,12 +23534,6 @@
         }
       ],
       "metrics": [
-        {
-          "timestamp": "2026-10-10 04:01:36",
-          "users": 0,
-          "files": 0,
-          "status": "offline"
-        },
         {
           "timestamp": "2026-10-10 11:48:03",
           "users": 0,
@@ -24601,6 +24607,12 @@
           "users": 0,
           "files": 0,
           "status": "offline"
+        },
+        {
+          "timestamp": "2026-12-15 13:39:45",
+          "users": 0,
+          "files": 0,
+          "status": "offline"
         }
       ]
     },
@@ -24609,7 +24621,7 @@
       "port": 9197,
       "key": "31.40.212.254:9197",
       "first_seen": "2026-08-04 11:31:46",
-      "last_seen": "2026-12-14 12:07:22",
+      "last_seen": "2026-12-15 13:39:45",
       "status": "online",
       "name": "eDonkey Server 2",
       "description": "eDonkey Server 2",
@@ -24617,8 +24629,8 @@
       "country_code": "AR",
       "country_name": "Argentina",
       "flag": "<img src=\"https://flagcdn.io/ar.svg\" width=\"22\" height=\"15\" alt=\"AR\" class=\"flag-icon\" title=\"Argentina\">",
-      "users": 183,
-      "files": 109846,
+      "users": 182,
+      "files": 201388,
       "max_users": 300000,
       "soft_files": 1000000,
       "hard_files": 5000000,
@@ -24635,12 +24647,6 @@
         }
       ],
       "metrics": [
-        {
-          "timestamp": "2026-10-10 04:01:36",
-          "users": 183,
-          "files": 207837,
-          "status": "online"
-        },
         {
           "timestamp": "2026-10-10 11:48:03",
           "users": 271,
@@ -25714,6 +25720,12 @@
           "users": 183,
           "files": 109846,
           "status": "online"
+        },
+        {
+          "timestamp": "2026-12-15 13:39:45",
+          "users": 182,
+          "files": 201388,
+          "status": "online"
         }
       ]
     },
@@ -25723,7 +25735,7 @@
       "key": "185.25.48.89:18357",
       "first_seen": "2026-08-04 11:31:46",
       "last_seen": "2026-12-14 12:07:22",
-      "status": "online",
+      "status": "offline",
       "name": "Akteon Server",
       "description": "Akteon Server",
       "version": "17.15",
@@ -25748,12 +25760,6 @@
         }
       ],
       "metrics": [
-        {
-          "timestamp": "2026-10-10 04:01:36",
-          "users": 1780,
-          "files": 1290843,
-          "status": "online"
-        },
         {
           "timestamp": "2026-10-10 11:48:03",
           "users": 2606,
@@ -26827,6 +26833,12 @@
           "users": 1930,
           "files": 1036788,
           "status": "online"
+        },
+        {
+          "timestamp": "2026-12-15 13:39:45",
+          "users": 0,
+          "files": 0,
+          "status": "offline"
         }
       ]
     },
@@ -26835,7 +26847,7 @@
       "port": 4232,
       "key": "57.131.35.107:4232",
       "first_seen": "2026-08-04 11:31:46",
-      "last_seen": "2026-12-14 12:07:22",
+      "last_seen": "2026-12-15 13:39:45",
       "status": "online",
       "name": "MO-ad-free",
       "description": "!Pv6 2001:41d0:2005:100::1694",
@@ -26843,8 +26855,8 @@
       "country_code": "IT",
       "country_name": "Italy",
       "flag": "<img src=\"https://flagcdn.io/it.svg\" width=\"22\" height=\"15\" alt=\"IT\" class=\"flag-icon\" title=\"Italy\">",
-      "users": 2775,
-      "files": 1004512,
+      "users": 3042,
+      "files": 939117,
       "max_users": 50000,
       "soft_files": 250000,
       "hard_files": 250000,
@@ -26873,12 +26885,6 @@
         }
       ],
       "metrics": [
-        {
-          "timestamp": "2026-10-10 04:01:36",
-          "users": 3370,
-          "files": 1874050,
-          "status": "online"
-        },
         {
           "timestamp": "2026-10-10 11:48:03",
           "users": 5046,
@@ -27952,6 +27958,12 @@
           "users": 2775,
           "files": 1004512,
           "status": "online"
+        },
+        {
+          "timestamp": "2026-12-15 13:39:45",
+          "users": 3042,
+          "files": 939117,
+          "status": "online"
         }
       ]
     },
@@ -27960,7 +27972,7 @@
       "port": 33333,
       "key": "213.252.245.239:33333",
       "first_seen": "2026-08-04 11:31:46",
-      "last_seen": "2026-12-14 12:07:22",
+      "last_seen": "2026-12-15 13:39:45",
       "status": "online",
       "name": "Astra-5",
       "description": "Astra-5 Server",
@@ -27968,8 +27980,8 @@
       "country_code": "LT",
       "country_name": "Lithuania",
       "flag": "<img src=\"https://flagcdn.io/lt.svg\" width=\"22\" height=\"15\" alt=\"LT\" class=\"flag-icon\" title=\"Lithuania\">",
-      "users": 1593,
-      "files": 722915,
+      "users": 1934,
+      "files": 927615,
       "max_users": 300000,
       "soft_files": 1000000,
       "hard_files": 5000000,
@@ -27986,12 +27998,6 @@
         }
       ],
       "metrics": [
-        {
-          "timestamp": "2026-10-10 04:01:36",
-          "users": 1469,
-          "files": 812336,
-          "status": "online"
-        },
         {
           "timestamp": "2026-10-10 11:48:03",
           "users": 2191,
@@ -29065,6 +29071,12 @@
           "users": 1593,
           "files": 722915,
           "status": "online"
+        },
+        {
+          "timestamp": "2026-12-15 13:39:45",
+          "users": 1934,
+          "files": 927615,
+          "status": "online"
         }
       ]
     },
@@ -29073,7 +29085,7 @@
       "port": 18357,
       "key": "147.78.0.252:18357",
       "first_seen": "2026-08-04 11:31:46",
-      "last_seen": "2026-12-14 12:07:22",
+      "last_seen": "2026-12-15 13:39:45",
       "status": "online",
       "name": "Akteon Server No8",
       "description": "Akteon Server No8",
@@ -29081,8 +29093,8 @@
       "country_code": "AE",
       "country_name": "United Arab Emirates",
       "flag": "<img src=\"https://flagcdn.io/ae.svg\" width=\"22\" height=\"15\" alt=\"AE\" class=\"flag-icon\" title=\"United Arab Emirates\">",
-      "users": 232,
-      "files": 136167,
+      "users": 293,
+      "files": 268854,
       "max_users": 300000,
       "soft_files": 1000000,
       "hard_files": 5000000,
@@ -29099,12 +29111,6 @@
         }
       ],
       "metrics": [
-        {
-          "timestamp": "2026-10-10 04:01:36",
-          "users": 326,
-          "files": 292430,
-          "status": "online"
-        },
         {
           "timestamp": "2026-10-10 11:48:03",
           "users": 415,
@@ -30178,6 +30184,12 @@
           "users": 232,
           "files": 136167,
           "status": "online"
+        },
+        {
+          "timestamp": "2026-12-15 13:39:45",
+          "users": 293,
+          "files": 268854,
+          "status": "online"
         }
       ]
     },
@@ -30186,7 +30198,7 @@
       "port": 18357,
       "key": "91.148.135.253:18357",
       "first_seen": "2026-08-04 11:31:46",
-      "last_seen": "2026-12-14 12:07:22",
+      "last_seen": "2026-12-15 13:39:45",
       "status": "online",
       "name": "Akteon Server No3",
       "description": "Akteon Server No3",
@@ -30194,8 +30206,8 @@
       "country_code": "CY",
       "country_name": "Cyprus",
       "flag": "<img src=\"https://flagcdn.io/cy.svg\" width=\"22\" height=\"15\" alt=\"CY\" class=\"flag-icon\" title=\"Cyprus\">",
-      "users": 138,
-      "files": 92743,
+      "users": 151,
+      "files": 101013,
       "max_users": 300000,
       "soft_files": 1000000,
       "hard_files": 5000000,
@@ -30212,12 +30224,6 @@
         }
       ],
       "metrics": [
-        {
-          "timestamp": "2026-10-10 04:01:36",
-          "users": 168,
-          "files": 202999,
-          "status": "online"
-        },
         {
           "timestamp": "2026-10-10 11:48:03",
           "users": 220,
@@ -31291,6 +31297,12 @@
           "users": 138,
           "files": 92743,
           "status": "online"
+        },
+        {
+          "timestamp": "2026-12-15 13:39:45",
+          "users": 151,
+          "files": 101013,
+          "status": "online"
         }
       ]
     },
@@ -31299,7 +31311,7 @@
       "port": 43333,
       "key": "213.252.245.239:43333",
       "first_seen": "2026-08-04 11:31:46",
-      "last_seen": "2026-12-14 12:07:22",
+      "last_seen": "2026-12-15 13:39:45",
       "status": "online",
       "name": "Astra-3",
       "description": "Astra-3 Server",
@@ -31307,8 +31319,8 @@
       "country_code": "LT",
       "country_name": "Lithuania",
       "flag": "<img src=\"https://flagcdn.io/lt.svg\" width=\"22\" height=\"15\" alt=\"LT\" class=\"flag-icon\" title=\"Lithuania\">",
-      "users": 2712,
-      "files": 1379907,
+      "users": 3016,
+      "files": 1830915,
       "max_users": 300000,
       "soft_files": 1000000,
       "hard_files": 5000000,
@@ -31325,12 +31337,6 @@
         }
       ],
       "metrics": [
-        {
-          "timestamp": "2026-10-10 04:01:36",
-          "users": 2491,
-          "files": 1966886,
-          "status": "online"
-        },
         {
           "timestamp": "2026-10-10 11:48:03",
           "users": 3399,
@@ -32404,6 +32410,12 @@
           "users": 2712,
           "files": 1379907,
           "status": "online"
+        },
+        {
+          "timestamp": "2026-12-15 13:39:45",
+          "users": 3016,
+          "files": 1830915,
+          "status": "online"
         }
       ]
     },
@@ -32412,7 +32424,7 @@
       "port": 4232,
       "key": "77.42.68.79:4232",
       "first_seen": "2026-08-04 11:31:46",
-      "last_seen": "2026-12-14 12:07:22",
+      "last_seen": "2026-12-15 13:39:45",
       "status": "online",
       "name": "Nordic-Server",
       "description": "!NFO-Server v18.1",
@@ -32420,8 +32432,8 @@
       "country_code": "FI",
       "country_name": "Finland",
       "flag": "<img src=\"https://flagcdn.io/fi.svg\" width=\"22\" height=\"15\" alt=\"FI\" class=\"flag-icon\" title=\"Finland\">",
-      "users": 4544,
-      "files": 2394556,
+      "users": 4854,
+      "files": 2424550,
       "max_users": 50000,
       "soft_files": 1000000,
       "hard_files": 1000000,
@@ -32458,12 +32470,6 @@
         }
       ],
       "metrics": [
-        {
-          "timestamp": "2026-10-10 04:01:36",
-          "users": 3197,
-          "files": 3172903,
-          "status": "online"
-        },
         {
           "timestamp": "2026-10-10 11:48:03",
           "users": 5503,
@@ -33537,6 +33543,12 @@
           "users": 4544,
           "files": 2394556,
           "status": "online"
+        },
+        {
+          "timestamp": "2026-12-15 13:39:45",
+          "users": 4854,
+          "files": 2424550,
+          "status": "online"
         }
       ]
     },
@@ -33545,7 +33557,7 @@
       "port": 47111,
       "key": "185.186.77.252:47111",
       "first_seen": "2026-08-04 11:31:46",
-      "last_seen": "2026-12-14 12:07:22",
+      "last_seen": "2026-12-15 13:39:45",
       "status": "online",
       "name": "Holy Donkey 2",
       "description": "Holy Donkey 2 Server",
@@ -33553,8 +33565,8 @@
       "country_code": "AL",
       "country_name": "Albania",
       "flag": "<img src=\"https://flagcdn.io/al.svg\" width=\"22\" height=\"15\" alt=\"AL\" class=\"flag-icon\" title=\"Albania\">",
-      "users": 192,
-      "files": 176125,
+      "users": 214,
+      "files": 238991,
       "max_users": 300000,
       "soft_files": 1000000,
       "hard_files": 5000000,
@@ -33571,12 +33583,6 @@
         }
       ],
       "metrics": [
-        {
-          "timestamp": "2026-10-10 04:01:36",
-          "users": 123,
-          "files": 95582,
-          "status": "online"
-        },
         {
           "timestamp": "2026-10-10 11:48:03",
           "users": 190,
@@ -34650,6 +34656,12 @@
           "users": 192,
           "files": 176125,
           "status": "online"
+        },
+        {
+          "timestamp": "2026-12-15 13:39:45",
+          "users": 214,
+          "files": 238991,
+          "status": "online"
         }
       ]
     },
@@ -34658,7 +34670,7 @@
       "port": 31031,
       "key": "185.237.185.226:31031",
       "first_seen": "2026-08-04 11:31:46",
-      "last_seen": "2026-12-14 12:07:22",
+      "last_seen": "2026-12-15 13:39:45",
       "status": "online",
       "name": "Gaal",
       "description": "Gaal Server",
@@ -34666,8 +34678,8 @@
       "country_code": "LT",
       "country_name": "Lithuania",
       "flag": "<img src=\"https://flagcdn.io/lt.svg\" width=\"22\" height=\"15\" alt=\"LT\" class=\"flag-icon\" title=\"Lithuania\">",
-      "users": 207,
-      "files": 126924,
+      "users": 212,
+      "files": 136754,
       "max_users": 300000,
       "soft_files": 1000000,
       "hard_files": 5000000,
@@ -34684,12 +34696,6 @@
         }
       ],
       "metrics": [
-        {
-          "timestamp": "2026-10-10 04:01:36",
-          "users": 213,
-          "files": 218008,
-          "status": "online"
-        },
         {
           "timestamp": "2026-10-10 11:48:03",
           "users": 287,
@@ -35763,6 +35769,12 @@
           "users": 207,
           "files": 126924,
           "status": "online"
+        },
+        {
+          "timestamp": "2026-12-15 13:39:45",
+          "users": 212,
+          "files": 136754,
+          "status": "online"
         }
       ]
     },
@@ -35797,12 +35809,6 @@
         }
       ],
       "metrics": [
-        {
-          "timestamp": "2026-10-10 04:01:36",
-          "users": 0,
-          "files": 0,
-          "status": "offline"
-        },
         {
           "timestamp": "2026-10-10 11:48:03",
           "users": 0,
@@ -36873,6 +36879,12 @@
         },
         {
           "timestamp": "2026-12-14 12:07:22",
+          "users": 0,
+          "files": 0,
+          "status": "offline"
+        },
+        {
+          "timestamp": "2026-12-15 13:39:45",
           "users": 0,
           "files": 0,
           "status": "offline"
@@ -36911,12 +36923,6 @@
       ],
       "metrics": [
         {
-          "timestamp": "2026-10-10 04:01:36",
-          "users": 0,
-          "files": 0,
-          "status": "offline"
-        },
-        {
           "timestamp": "2026-10-10 11:48:03",
           "users": 0,
           "files": 0,
@@ -37989,6 +37995,12 @@
           "users": 0,
           "files": 0,
           "status": "offline"
+        },
+        {
+          "timestamp": "2026-12-15 13:39:45",
+          "users": 0,
+          "files": 0,
+          "status": "offline"
         }
       ]
     },
@@ -38023,12 +38035,6 @@
         }
       ],
       "metrics": [
-        {
-          "timestamp": "2026-10-10 04:01:36",
-          "users": 50,
-          "files": 3282,
-          "status": "online"
-        },
         {
           "timestamp": "2026-10-10 11:48:03",
           "users": 94,
@@ -39102,6 +39108,12 @@
           "users": 0,
           "files": 0,
           "status": "offline"
+        },
+        {
+          "timestamp": "2026-12-15 13:39:45",
+          "users": 0,
+          "files": 0,
+          "status": "offline"
         }
       ]
     },
@@ -39144,12 +39156,6 @@
         }
       ],
       "metrics": [
-        {
-          "timestamp": "2026-10-10 04:01:36",
-          "users": 496,
-          "files": 138585,
-          "status": "online"
-        },
         {
           "timestamp": "2026-10-10 11:48:03",
           "users": 914,
@@ -40223,6 +40229,12 @@
           "users": 0,
           "files": 0,
           "status": "offline"
+        },
+        {
+          "timestamp": "2026-12-15 13:39:45",
+          "users": 0,
+          "files": 0,
+          "status": "offline"
         }
       ]
     },
@@ -40247,12 +40259,6 @@
       "name_history": [],
       "desc_history": [],
       "metrics": [
-        {
-          "timestamp": "2026-10-10 04:01:36",
-          "users": 0,
-          "files": 0,
-          "status": "offline"
-        },
         {
           "timestamp": "2026-10-10 11:48:03",
           "users": 0,
@@ -41326,6 +41332,12 @@
           "users": 0,
           "files": 0,
           "status": "offline"
+        },
+        {
+          "timestamp": "2026-12-15 13:39:45",
+          "users": 0,
+          "files": 0,
+          "status": "offline"
         }
       ]
     },
@@ -41372,12 +41384,6 @@
         }
       ],
       "metrics": [
-        {
-          "timestamp": "2026-10-10 04:01:36",
-          "users": 1946,
-          "files": 670162,
-          "status": "online"
-        },
         {
           "timestamp": "2026-10-10 11:48:03",
           "users": 1575,
@@ -42451,6 +42457,12 @@
           "users": 0,
           "files": 0,
           "status": "offline"
+        },
+        {
+          "timestamp": "2026-12-15 13:39:45",
+          "users": 0,
+          "files": 0,
+          "status": "offline"
         }
       ]
     },
@@ -42485,12 +42497,6 @@
         }
       ],
       "metrics": [
-        {
-          "timestamp": "2026-10-10 04:01:36",
-          "users": 86,
-          "files": 35706,
-          "status": "online"
-        },
         {
           "timestamp": "2026-10-10 11:48:03",
           "users": 148,
@@ -43564,6 +43570,12 @@
           "users": 0,
           "files": 0,
           "status": "offline"
+        },
+        {
+          "timestamp": "2026-12-15 13:39:45",
+          "users": 0,
+          "files": 0,
+          "status": "offline"
         }
       ]
     },
@@ -43610,12 +43622,6 @@
         }
       ],
       "metrics": [
-        {
-          "timestamp": "2026-10-10 04:01:36",
-          "users": 0,
-          "files": 0,
-          "status": "offline"
-        },
         {
           "timestamp": "2026-10-10 11:48:03",
           "users": 0,
@@ -44689,6 +44695,12 @@
           "users": 0,
           "files": 0,
           "status": "offline"
+        },
+        {
+          "timestamp": "2026-12-15 13:39:45",
+          "users": 0,
+          "files": 0,
+          "status": "offline"
         }
       ]
     },
@@ -44731,12 +44743,6 @@
         }
       ],
       "metrics": [
-        {
-          "timestamp": "2026-10-10 04:01:36",
-          "users": 0,
-          "files": 0,
-          "status": "offline"
-        },
         {
           "timestamp": "2026-10-10 11:48:03",
           "users": 0,
@@ -45810,6 +45816,12 @@
           "users": 0,
           "files": 0,
           "status": "offline"
+        },
+        {
+          "timestamp": "2026-12-15 13:39:45",
+          "users": 0,
+          "files": 0,
+          "status": "offline"
         }
       ]
     },
@@ -45818,16 +45830,16 @@
       "port": 5555,
       "key": "176.125.242.230:5555",
       "first_seen": "2026-10-06 04:32:16",
-      "last_seen": "2026-12-14 12:07:22",
+      "last_seen": "2026-12-15 13:39:45",
       "status": "online",
       "name": "emule-qt.org - eNode",
       "description": "Over 250 mio files!",
-      "version": "17.15 (eNode-go v0.5.37)",
+      "version": "17.15 (eNode-go v0.5.40)",
       "country_code": "MD",
       "country_name": "Moldova",
       "flag": "<img src=\"https://flagcdn.io/md.svg\" width=\"22\" height=\"15\" alt=\"MD\" class=\"flag-icon\" title=\"Moldova\">",
-      "users": 27415,
-      "files": 66536321,
+      "users": 27310,
+      "files": 67493758,
       "max_users": 300000,
       "soft_files": 70000,
       "hard_files": 80000,
@@ -45864,12 +45876,6 @@
         }
       ],
       "metrics": [
-        {
-          "timestamp": "2026-10-10 04:01:36",
-          "users": 57437,
-          "files": 9708174,
-          "status": "online"
-        },
         {
           "timestamp": "2026-10-10 11:48:03",
           "users": 61465,
@@ -46943,6 +46949,12 @@
           "users": 27415,
           "files": 66536321,
           "status": "online"
+        },
+        {
+          "timestamp": "2026-12-15 13:39:45",
+          "users": 27310,
+          "files": 67493758,
+          "status": "online"
         }
       ]
     },
@@ -46951,7 +46963,7 @@
       "port": 6666,
       "key": "57.128.161.24:6666",
       "first_seen": "2026-10-10 16:51:22",
-      "last_seen": "2026-12-14 12:07:22",
+      "last_seen": "2026-12-15 13:39:45",
       "status": "online",
       "name": "Cyberchrist",
       "description": "Cyberchrist eMule server",
@@ -46959,8 +46971,8 @@
       "country_code": "GB",
       "country_name": "United Kingdom",
       "flag": "<img src=\"https://flagcdn.io/gb.svg\" width=\"22\" height=\"15\" alt=\"GB\" class=\"flag-icon\" title=\"United Kingdom\">",
-      "users": 1955,
-      "files": 1055527,
+      "users": 2189,
+      "files": 880745,
       "max_users": 10000,
       "soft_files": 0,
       "hard_files": 0,
@@ -48044,6 +48056,12 @@
           "users": 1955,
           "files": 1055527,
           "status": "online"
+        },
+        {
+          "timestamp": "2026-12-15 13:39:45",
+          "users": 2189,
+          "files": 880745,
+          "status": "online"
         }
       ]
     },
@@ -49121,6 +49139,12 @@
           "users": 0,
           "files": 0,
           "status": "offline"
+        },
+        {
+          "timestamp": "2026-12-15 13:39:45",
+          "users": 0,
+          "files": 0,
+          "status": "offline"
         }
       ]
     },
@@ -50140,6 +50164,12 @@
           "users": 0,
           "files": 0,
           "status": "offline"
+        },
+        {
+          "timestamp": "2026-12-15 13:39:45",
+          "users": 0,
+          "files": 0,
+          "status": "offline"
         }
       ]
     },
@@ -50148,7 +50178,7 @@
       "port": 4661,
       "key": "54.37.74.32:4661",
       "first_seen": "2026-11-02 04:01:52",
-      "last_seen": "2026-12-14 12:07:22",
+      "last_seen": "2026-12-15 13:39:45",
       "status": "online",
       "name": "anarchia networks 1",
       "description": "no pedo, max sources - JEMule Server v1.7.5",
@@ -50156,8 +50186,8 @@
       "country_code": "DE",
       "country_name": "Germany",
       "flag": "<img src=\"https://flagcdn.io/de.svg\" width=\"22\" height=\"15\" alt=\"DE\" class=\"flag-icon\" title=\"Germany\">",
-      "users": 5491,
-      "files": 33312773,
+      "users": 3653,
+      "files": 33506014,
       "max_users": 200000,
       "soft_files": 100000,
       "hard_files": 2000000,
@@ -50803,6 +50833,12 @@
           "users": 5491,
           "files": 33312773,
           "status": "online"
+        },
+        {
+          "timestamp": "2026-12-15 13:39:45",
+          "users": 3653,
+          "files": 33506014,
+          "status": "online"
         }
       ]
     },
@@ -50811,7 +50847,7 @@
       "port": 4661,
       "key": "185.213.22.235:4661",
       "first_seen": "2026-11-02 04:01:52",
-      "last_seen": "2026-12-14 12:07:22",
+      "last_seen": "2026-12-15 13:39:45",
       "status": "online",
       "name": "anarchia networks 2",
       "description": "no pedo, max sources - JEMule Server v1.7.6",
@@ -50819,8 +50855,8 @@
       "country_code": "BE",
       "country_name": "Belgium",
       "flag": "<img src=\"https://flagcdn.io/be.svg\" width=\"22\" height=\"15\" alt=\"BE\" class=\"flag-icon\" title=\"Belgium\">",
-      "users": 547,
-      "files": 33312706,
+      "users": 628,
+      "files": 33505958,
       "max_users": 50000,
       "soft_files": 100000,
       "hard_files": 2000000,
@@ -51486,6 +51522,12 @@
           "users": 547,
           "files": 33312706,
           "status": "online"
+        },
+        {
+          "timestamp": "2026-12-15 13:39:45",
+          "users": 628,
+          "files": 33505958,
+          "status": "online"
         }
       ]
     },
@@ -51494,7 +51536,7 @@
       "port": 4661,
       "key": "82.192.72.186:4661",
       "first_seen": "2026-11-04 13:41:24",
-      "last_seen": "2026-12-14 12:07:22",
+      "last_seen": "2026-12-15 13:39:45",
       "status": "online",
       "name": "Drunken Donkey Unlimited Server",
       "description": "Everything or Nothing",
@@ -51502,8 +51544,8 @@
       "country_code": "NL",
       "country_name": "The Netherlands",
       "flag": "<img src=\"https://flagcdn.io/nl.svg\" width=\"22\" height=\"15\" alt=\"NL\" class=\"flag-icon\" title=\"The Netherlands\">",
-      "users": 1242,
-      "files": 766204,
+      "users": 1332,
+      "files": 944564,
       "max_users": 150000,
       "soft_files": 1000000,
       "hard_files": 1000000,
@@ -52065,6 +52107,12 @@
           "users": 1242,
           "files": 766204,
           "status": "online"
+        },
+        {
+          "timestamp": "2026-12-15 13:39:45",
+          "users": 1332,
+          "files": 944564,
+          "status": "online"
         }
       ]
     },
@@ -52073,16 +52121,16 @@
       "port": 6555,
       "key": "176.116.0.51:6555",
       "first_seen": "2026-11-07 04:20:18",
-      "last_seen": "2026-12-14 12:07:22",
+      "last_seen": "2026-12-15 13:39:45",
       "status": "online",
       "name": "emule-qt.org - BiG BanG eNode",
       "description": "Max file selection!",
-      "version": "17.15 (eNode-go v0.5.37)",
+      "version": "17.15 (eNode-go v0.5.40)",
       "country_code": "NL",
       "country_name": "The Netherlands",
       "flag": "<img src=\"https://flagcdn.io/nl.svg\" width=\"22\" height=\"15\" alt=\"NL\" class=\"flag-icon\" title=\"The Netherlands\">",
-      "users": 10202,
-      "files": 34958302,
+      "users": 10328,
+      "files": 35641116,
       "max_users": 300000,
       "soft_files": 70000,
       "hard_files": 80000,
@@ -52596,6 +52644,12 @@
           "users": 10202,
           "files": 34958302,
           "status": "online"
+        },
+        {
+          "timestamp": "2026-12-15 13:39:45",
+          "users": 10328,
+          "files": 35641116,
+          "status": "online"
         }
       ]
     },
@@ -52604,16 +52658,16 @@
       "port": 7555,
       "key": "176.116.0.62:7555",
       "first_seen": "2026-11-07 21:22:22",
-      "last_seen": "2026-12-14 12:07:22",
+      "last_seen": "2026-12-15 13:39:45",
       "status": "online",
       "name": "Razorback 4",
       "description": "Usenet meets ed3k",
-      "version": "17.15 (eNode-go v0.5.37)",
+      "version": "17.15 (eNode-go v0.5.40)",
       "country_code": "NL",
       "country_name": "The Netherlands",
       "flag": "<img src=\"https://flagcdn.io/nl.svg\" width=\"22\" height=\"15\" alt=\"NL\" class=\"flag-icon\" title=\"The Netherlands\">",
-      "users": 3968,
-      "files": 39762862,
+      "users": 4091,
+      "files": 40426512,
       "max_users": 300000,
       "soft_files": 70000,
       "hard_files": 80000,
@@ -53115,6 +53169,12 @@
           "users": 3968,
           "files": 39762862,
           "status": "online"
+        },
+        {
+          "timestamp": "2026-12-15 13:39:45",
+          "users": 4091,
+          "files": 40426512,
+          "status": "online"
         }
       ]
     },
@@ -53123,7 +53183,7 @@
       "port": 4321,
       "key": "91.119.212.60:4321",
       "first_seen": "2026-11-20 14:48:20",
-      "last_seen": "2026-12-14 12:07:22",
+      "last_seen": "2026-12-15 13:39:45",
       "status": "online",
       "name": "Hugo1",
       "description": "Hugo 1",
@@ -53131,8 +53191,8 @@
       "country_code": "AT",
       "country_name": "Austria",
       "flag": "<img src=\"https://flagcdn.io/at.svg\" width=\"22\" height=\"15\" alt=\"AT\" class=\"flag-icon\" title=\"Austria\">",
-      "users": 44,
-      "files": 21169,
+      "users": 85,
+      "files": 60701,
       "max_users": 5000,
       "soft_files": 500000,
       "hard_files": 1000000,
@@ -53436,6 +53496,12 @@
           "users": 44,
           "files": 21169,
           "status": "online"
+        },
+        {
+          "timestamp": "2026-12-15 13:39:45",
+          "users": 85,
+          "files": 60701,
+          "status": "online"
         }
       ]
     },
@@ -53691,6 +53757,12 @@
           "users": 0,
           "files": 0,
           "status": "offline"
+        },
+        {
+          "timestamp": "2026-12-15 13:39:45",
+          "users": 0,
+          "files": 0,
+          "status": "offline"
         }
       ]
     },
@@ -53699,7 +53771,7 @@
       "port": 4232,
       "key": "37.15.63.130:4232",
       "first_seen": "2026-12-07 18:17:21",
-      "last_seen": "2026-12-14 12:07:22",
+      "last_seen": "2026-12-15 13:39:45",
       "status": "online",
       "name": "Mazinga Server",
       "description": "Mazinga High-performance eDonkey server",
@@ -53707,8 +53779,8 @@
       "country_code": "ES",
       "country_name": "Spain",
       "flag": "<img src=\"https://flagcdn.io/es.svg\" width=\"22\" height=\"15\" alt=\"ES\" class=\"flag-icon\" title=\"Spain\">",
-      "users": 656,
-      "files": 164793,
+      "users": 718,
+      "files": 222906,
       "max_users": 50000,
       "soft_files": 6000,
       "hard_files": 12000,
@@ -53789,6 +53861,12 @@
           "timestamp": "2026-12-14 12:07:22",
           "users": 656,
           "files": 164793,
+          "status": "online"
+        },
+        {
+          "timestamp": "2026-12-15 13:39:45",
+          "users": 718,
+          "files": 222906,
           "status": "online"
         }
       ]
